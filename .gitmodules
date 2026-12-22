@@ -1,0 +1,12 @@
+[submodule "apps/MenuWren"]
+	path = apps/MenuWren
+	url = https://github.com/dane-berryman/MenuWren.git
+[submodule "apps/DriveWren"]
+	path = apps/DriveWren
+	url = https://github.com/dane-berryman/DriveWren.git
+[submodule "apps/PhosphorDeck"]
+	path = apps/PhosphorDeck
+	url = https://github.com/dane-berryman/PhosphorDeck.git
+[submodule "applets/quicksettings-cinnamon"]
+	path = applets/quicksettings-cinnamon
+	url = https://github.com/dane-berryman/quicksettings-cinnamon.git

@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="assets/branding/bluewren-os.webp"><img src="assets/branding/bluewren-header.svg" width="460" alt="BlueWren OS logo featuring the Australian Superb Fairywren"></a>
+</p>
+
 # BlueWren OS
 
 BlueWren OS brings together a customisable Cinnamon desktop and a collection of Linux applications for Fedora. Inspired by the Australian superb fairywren, the planned desktop pairs a dark theme with aqua accents, a menu you can organise yourself and a single panel for everyday controls.
